@@ -1,8 +1,8 @@
 {
   "lastUpdate": "2026-06-04",
   "dailyQuests": [
-    {"id": 1, "title": "Rozwiaz 28 zadań z ulamkow", "reward": 120},
-    {"id": 2, "title": "Rozwiaz 17 zadan z mnozenia", "reward": 55},
+    {"id": 1, "title": "Rozwiaz 43 zadań z ulamkow", "reward": 120},
+    {"id": 2, "title": "Rozwiaz 37 zadan z mnozenia", "reward": 55},
     {"id": 3, "title": "Testowanie czasu odswiezania", "reward": 505}
   ]
 }
